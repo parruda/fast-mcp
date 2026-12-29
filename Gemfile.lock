@@ -5,7 +5,7 @@ PATH
       addressable (~> 2.8)
       base64
       dry-schema (~> 1.14)
-      json (~> 2.0)
+      json (>= 2.0, < 4.0)
       mime-types (~> 3.4)
       rack (~> 3.1)
 
@@ -137,7 +137,7 @@ PLATFORMS
 
 DEPENDENCIES
   fast-mcp-annotations!
-  json (~> 2.0)
+  json (>= 2.0, < 4.0)
   mime-types (~> 3.4)
   pry
   puma

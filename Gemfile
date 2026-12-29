@@ -6,7 +6,7 @@ source 'https://rubygems.org'
 gemspec
 
 group :development, :test do
-  gem 'json', '~> 2.0'
+  gem 'json', '>= 2.0', '< 4.0'
   gem 'mime-types', '~> 3.4'
   gem 'pry'
   gem 'rake', '~> 13.0'
